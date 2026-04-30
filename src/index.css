@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fdf9ee;
+  --color-gold-100: #faf0d0;
+  --color-gold-200: #f4dfa0;
+  --color-gold-300: #ecc96a;
+  --color-gold-400: #e4b340;
+  --color-gold-500: #D4A017;
+  --color-gold-600: #b88312;
+  --color-gold-700: #8f6110;
+  --color-gold-800: #714d13;
+  --color-gold-900: #5c3f13;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-devanagari: 'Noto Serif Devanagari', serif;
+}
+
+.shop-name {
+  font-family: var(--font-devanagari);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    font-family: var(--font-sans);
+    background-color: #f9fafb;
+    color: #111827;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  input, textarea, select { user-select: text; }
+}
+
+@layer components {
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #111827;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  .btn-primary:hover { background-color: #1f2937; }
+  .btn-primary:active { background-color: #030712; }
+  .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #ffffff;
+    color: #374151;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    border: 1px solid #e5e7eb;
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  .btn-secondary:hover { background-color: #f9fafb; }
+  .btn-secondary:active { background-color: #f3f4f6; }
+  .btn-secondary:disabled { opacity: 0.5; }
+
+  .btn-gold {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #D4A017;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  .btn-gold:hover { background-color: #b88312; }
+
+  .input-field {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    outline: none;
+    transition: box-shadow 0.15s;
+    color: #111827;
+  }
+  .input-field::placeholder { color: #9ca3af; }
+  .input-field:focus {
+    box-shadow: 0 0 0 2px #111827;
+    border-color: transparent;
+  }
+
+  .card {
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    border: 1px solid #f3f4f6;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05);
+  }
+
+  .badge-active {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.125rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background-color: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #dcfce7;
+  }
+  .badge-partial {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.125rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background-color: #fffbeb;
+    color: #b45309;
+    border: 1px solid #fef3c7;
+  }
+  .badge-closed {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.125rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background-color: #f3f4f6;
+    color: #6b7280;
+    border: 1px solid #e5e7eb;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #e5e7eb; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #d1d5db; }
